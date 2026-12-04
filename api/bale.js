@@ -387,7 +387,7 @@ module.exports = async function handler(req, res) {
           caption:
             "📚 درس " + note.lesson +
             "\nنویسنده: " + note.author +
-            "\nجزوات هفته اول تا نهم"
+            "\nجزوات هفته اول تا دهم"
         });
 
         if (!result.ok) {
