@@ -19,19 +19,16 @@ const lessons = [
   "اجتماعی",
 ];
 
-// هشدار ثابت مربوط به جزوات هفته یازدهم
-const WEEK_NOTICE =
-  "⚠️ توجه مهم:\n" +
-  "این جزوات فقط مربوط به هفته یازدهم هستند؛ " +
-  "مجموعه کامل جزوات از هفته اول تا هفته یازدهم نیستند " +
-  "و صرفاً مطالب هفته یازدهم را شامل می‌شوند.";
+
+const WEEK_NOTICE = `⚠️ توجه مهم:
+
+این جزوات فقط مربوط به هفته یازدهم هستند.
+این مجموعه شامل جزوات هفته اول تا یازدهم نیست و صرفاً مطالب ارائه‌شده در هفته یازدهم را در بر می‌گیرد.`;
 
 
-// فقط جزوات هفته یازدهم
+
 const notes = [
-
   // دانیال ایمان‌پور
-
   {
     lesson: "هندسه",
     author: "دانیال ایمان‌پور",
@@ -55,12 +52,10 @@ const notes = [
   {
     lesson: "زیست",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:-5541276808485331200:0:ecbfeb8f03d3707d7be99fdce886d04c1109a896726dfe261ae4bf3a100416fb6ec85560251c211f83fec623fa77d3b09335c4990847e3f7"
+    fileId: "1082435463:-5541276808485331200:0:ecbfeb8f03d3707d7be99b78f24a5a10e1109a896726dfe261ae4bf3a100416fb6ec85560251c211f83fec623fa77d3b09335c4990847e3f7"
   },
 
-
   // متین بسطامی
-
   {
     lesson: "زیست",
     author: "متین بسطامی",
@@ -87,9 +82,7 @@ const notes = [
     fileId: "1082435463:6965041048165424899:0:67fe9217776afb6f0e2b73b038f1539ab814f2c359cb0e6d0a04ff853412c2131bf0339030b1ab7e1a9ec6f7595b78a8"
   },
 
-
   // متین نجفی
-
   {
     lesson: "تاریخ",
     author: "متین نجفی",
@@ -108,7 +101,7 @@ const notes = [
   {
     lesson: "هوش‌مصنوعی",
     author: "متین نجفی",
-    fileId: "1082435463:5193521818646814465:0:ad5e88c73fe1d86b21986d00a23dea241df4fc1a864b0d3d5ed460d994bd599b6d35658944bb4b648ed0f88580f8994"
+    fileId: "1082435463:5193521818646814465:0:ad5e88c73fe1d86bb21986d00a23dea241df4fc1a864b0d3d5ed460d994bd599b6d35658944bb4b648ed0f88580f8994"
   },
   {
     lesson: "معارف",
@@ -118,7 +111,7 @@ const notes = [
   {
     lesson: "زیست",
     author: "متین نجفی",
-    fileId: "1082435463:-6109156164062732542:0:ecbfeb8f03d3707d7c00fe7ece644a7f698a3984f85a74ffdc80035c96146183c75e586317a614ef"
+    fileId: "1082435463:-6109156164062732542:0:ecbfeb8f03d3707c00fe7ece644a7f698a3984f85a74ffdc80035c96146183c75e586317a614ef"
   },
   {
     lesson: "کشکول",
@@ -135,8 +128,9 @@ const notes = [
     author: "متین نجفی",
     fileId: "1082435463:6004245218816237312:0:9e602188365d29cfbf201a3138217ad5b814f2c359cb0e6d553bcd644d0503959207a2665475629f"
   }
-
 ];
+
+
 
 
 module.exports = async function handler(req, res) {
@@ -189,7 +183,6 @@ module.exports = async function handler(req, res) {
       }
 
       return result;
-
     } catch (error) {
       console.error(
         "BALE_NETWORK_ERROR|" +
@@ -209,7 +202,6 @@ module.exports = async function handler(req, res) {
     }
   };
 
-
   const sendMessage = (chatId, text, keyboard) => {
     const body = {
       chat_id: chatId,
@@ -224,7 +216,6 @@ module.exports = async function handler(req, res) {
 
     return api("sendMessage", body);
   };
-
 
   // ساخت منوی درس‌ها
   const lessonKeyboard = () => {
@@ -250,7 +241,6 @@ module.exports = async function handler(req, res) {
 
     return keyboard;
   };
-
 
   // ساخت منوی نویسندگان هر درس
   const authorKeyboard = (lesson) => {
@@ -283,18 +273,13 @@ module.exports = async function handler(req, res) {
     return keyboard;
   };
 
-
-  // نمایش منوی اصلی همراه با هشدار هفته یازدهم
   const showLessons = (chatId) => {
     return sendMessage(
       chatId,
-      "📚 جزوات هفته یازدهم دانشکده۴۱\n\n" +
-      WEEK_NOTICE +
-      "\n\nدرس موردنظر را انتخاب کن:",
+      `${WEEK_NOTICE}\n\n📚 جزوات دانشکده۴۱\n\nدرس موردنظر را انتخاب کن:`,
       lessonKeyboard()
     );
   };
-
 
   try {
     const update = req.body;
@@ -320,7 +305,6 @@ module.exports = async function handler(req, res) {
         return res.status(200).json({ ok: true });
       }
 
-
       // انتخاب درس
       if (data.startsWith("lesson:")) {
         const lessonIndex = Number(data.split(":")[1]);
@@ -338,8 +322,7 @@ module.exports = async function handler(req, res) {
         if (!hasNotes) {
           await sendMessage(
             chatId,
-            "هنوز جزوه‌ای برای این درس در هفته یازدهم ثبت نشده است.\n\n" +
-            WEEK_NOTICE,
+            "هنوز جزوه‌ای برای این درس ثبت نشده است.",
             [[
               {
                 text: "⬅️ بازگشت به درس‌ها",
@@ -353,16 +336,12 @@ module.exports = async function handler(req, res) {
 
         await sendMessage(
           chatId,
-          "📚 درس " + lesson +
-          "\n\n" +
-          WEEK_NOTICE +
-          "\n\nنویسنده را انتخاب کن:",
+          `${WEEK_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده را انتخاب کن:`,
           authorKeyboard(lesson)
         );
 
         return res.status(200).json({ ok: true });
       }
-
 
       // ارسال جزوه انتخاب‌شده
       if (data.startsWith("note:")) {
@@ -378,10 +357,9 @@ module.exports = async function handler(req, res) {
           chat_id: chatId,
           document: note.fileId,
           caption:
-            "📚 درس: " + note.lesson +
+            "📚 درس " + note.lesson +
             "\nنویسنده: " + note.author +
-            "\n\n" +
-            WEEK_NOTICE
+            "\nجزوات هفته یازدهم"
         });
 
         if (!result.ok) {
@@ -397,14 +375,12 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true });
     }
 
-
     // دریافت پیام عادی یا پست کانال
     const message = update?.message || update?.channel_post;
 
     if (!message) {
       return res.status(200).json({ ok: true });
     }
-
 
     // ثبت فایل‌های ارسالی به کانال آرشیو
     if (message.document) {
@@ -418,12 +394,10 @@ module.exports = async function handler(req, res) {
       );
     }
 
-
     // پست کانال منوی ربات را فعال نمی‌کند
     if (update?.channel_post) {
       return res.status(200).json({ ok: true });
     }
-
 
     const chatId = message.chat?.id;
     const text = (message.text || "").trim();
@@ -431,7 +405,6 @@ module.exports = async function handler(req, res) {
     if (!chatId) {
       return res.status(200).json({ ok: true });
     }
-
 
     // شروع ربات یا راهنما
     if (text === "/start" || text === "/help") {
