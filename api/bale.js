@@ -19,118 +19,190 @@ const lessons = [
   "اجتماعی",
 ];
 
-
-const WEEK_NOTICE = `⚠️ توجه مهم:
-
-این جزوات فقط مربوط به هفته یازدهم هستند.
-این مجموعه شامل جزوات هفته اول تا یازدهم نیست و صرفاً مطالب ارائه‌شده در هفته یازدهم را در بر می‌گیرد.`;
-
-
+const TERM_NOTICE =
+  "📚 مجموعه جزوات ترم اول سال تحصیلی نهم";
 
 const notes = [
+
   // دانیال ایمان‌پور
+
   {
     lesson: "هندسه",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:-2027018657622384896:0:51b41bf476de0a171923ee0a7df7f4c8b772226a9f0d352bc1182eab47ee3438c75e586317a614ef"
+    fileId: "1082435463:1039964710564601601:0:9e602188365d29cf7db55e9a40a24df78e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "فیزیک",
+    author: "دانیال ایمان‌پور",
+    fileId: "1082435463:1109038312321785603:0:9ce4f9f7c4c2cc5ac7e8f08672a510658e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "ریاضی",
+    author: "دانیال ایمان‌پور",
+    fileId: "1082435463:-2288942818085626110:0:edd339a770e88536ed9ab9dd798d57808e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "ادبیات",
+    author: "دانیال ایمان‌پور",
+    fileId: "1082435463:-4953965753876537597:0:7566a938b4eeaf7b82f0370f118db99fe0b0f8b69740261a5b97e2ccf66b87a7e9c75e586317a614ef"
+  },
+  {
+    lesson: "شیمی",
+    author: "دانیال ایمان‌پور",
+    fileId: "1082435463:-8944115658397507839:0:fcded9183cc2ea80589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
+  },
+  {
+    lesson: "زیست",
+    author: "دانیال ایمان‌پور",
+    fileId: "1082435463:1944529600671260417:0:ecbfeb8f03d3707d589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
   },
   {
     lesson: "جبر",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:3465166373660204802:0:51b41bf476de0a171923ee0a7df7f4c8d266b215d8ed8944eb946fa14eb2d4af"
+    fileId: "1082435463:7272471687034707712:0:86bfb31ccaa1c696b9a9feaaa38a55178e91ad7acf039ca39207a2665475629f"
   },
   {
-    lesson: "تاریخ",
+    lesson: "عربی",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:1578467644261277440:0:9f7f1411ca4da289fd29b03224d3169f41ccebbf70595ac30b801e425a85b34c542e9b185f146d933edc10faa2b12f059decd1877e3492c2"
+    fileId: "1082435463:-7844614767064703232:0:a3ae9f5fe4d57d26589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
   },
   {
-    lesson: "اجتماعی",
+    lesson: "هوش‌دیجیتال",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:-5474037996106539261:0:99a16bbd34814072d4fa36441bec76249ec44181e0c46d894d2f72e33cf6a874121ea43764db2c499b780ee5e01a6978365d9914605b1e5dac128c8bb8ac660c"
+    part: "بخش اول",
+    fileId: "1082435463:6227766554684235522:0:ad5e88c73fe1d86b3340fec8065d7ebc7766e077e95e6d245640b1b49c09a5732896119efaf420de861ec66ab2ac389a65bb17ff5cea3978c5cdc1d48aeb8019fe0bf773e80c6e89"
   },
   {
-    lesson: "زیست",
+    lesson: "هوش‌دیجیتال",
     author: "دانیال ایمان‌پور",
-    fileId: "1082435463:-5541276808485331200:0:ecbfeb8f03d3707d7be99b78f24a5a10e1109a896726dfe261ae4bf3a100416fb6ec85560251c211f83fec623fa77d3b09335c4990847e3f7"
+    part: "بخش دوم",
+    fileId: "1082435463:-1259944578281824510:0:ad5e88c73fe1d86b3340fec8065d7ebc7766e077e95e6d245640b1b49c09a5732896119efaf420de861ec66ab2ac389a65bb17ff5cea3978c5cdc1d48aeb80190e0bf15a1ff5d2d9"
   },
 
+
   // متین بسطامی
+
   {
-    lesson: "زیست",
+    lesson: "ریاضی",
     author: "متین بسطامی",
-    fileId: "1082435463:5328098721929502467:0:ecbfeb8f03d3707d7c00fe7ece644a7f5f92a6fd3bec729a23cc5565be195dd4586225cee9e14318"
+    fileId: "1082435463:1955445285645459200:0:edd339a770e88536ed9ab9dd798d57808e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "هندسه",
+    author: "متین بسطامی",
+    fileId: "1082435463:8892317270704856834:0:9e602188365d29cf7db55e9a40a24df78e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "فیزیک",
+    author: "متین بسطامی",
+    fileId: "1082435463:-7093135167744499967:0:9ce4f9f7c4c2cc5ac7e8f08672a510658e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
   },
   {
     lesson: "تاریخ",
     author: "متین بسطامی",
-    fileId: "1082435463:-3102340015593152766:0:9f7f1411ca4da289b5a90f18f25130fbb814f2c359cb0e6d0a04ff853412c2131bf0339030b1ab7e1a9ec6f7595b78a8"
+    fileId: "1082435463:962818268094996227:0:9f7f1411ca4da289266dc76ddde2f9298e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "زیست",
+    author: "متین بسطامی",
+    fileId: "1082435463:1600338830135533315:0:ecbfeb8f03d3707d589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
+  },
+  {
+    lesson: "جبر",
+    author: "متین بسطامی",
+    fileId: "1082435463:-4571605474809471232:0:86bfb31ccaa1c696b9a9feaaa38a55178e91ad7acf039ca39207a2665475629f"
+  },
+  {
+    lesson: "ادبیات",
+    author: "متین بسطامی",
+    fileId: "1082435463:-6238501951219425534:0:7566a938b4eeaf7b82f0370f118db99fe0b0f8b69740261a5b97e2ccf66b87a7e9c75e586317a614ef"
   },
   {
     lesson: "هوش‌مصنوعی",
     author: "متین بسطامی",
-    fileId: "1082435463:6761390519238598401:0:ad5e88c73fe1d86bb21986d00a23dea241df4fc1a864b0d3d5ed460d994bd5991369ff991f6ece833e704b5c82d1c0b69decd1877e3492c2"
+    fileId: "1082435463:-6016902243425509629:0:ad5e88c73fe1d86bb21986d00a23dea241df4fc1a864b0d3d46b17b487a6a8bfb65038211013f7349decd1877e3492c2"
+  },
+
+
+  // متین نجفی
+
+  {
+    lesson: "فیزیک",
+    author: "متین نجفی",
+    fileId: "1082435463:8063464371735699203:0:9ce4f9f7c4c2cc5ac7e8f08672a510658e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
   },
   {
     lesson: "ریاضی",
-    author: "متین بسطامی",
-    fileId: "1082435463:7998286301936099073:0:edd339a770e885360a3ffee0ce76a3d4b814f2c359cb0e6d0a04ff853412c2131bf0339030b1ab7e1a9ec6f7595b78a8"
+    author: "متین نجفی",
+    fileId: "1082435463:5651027619289308929:0:edd339a770e88536ed9ab9dd798d57808e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
   },
   {
-    lesson: "معارف",
-    author: "متین بسطامی",
-    fileId: "1082435463:6965041048165424899:0:67fe9217776afb6f0e2b73b038f1539ab814f2c359cb0e6d0a04ff853412c2131bf0339030b1ab7e1a9ec6f7595b78a8"
+    lesson: "ادبیات",
+    author: "متین نجفی",
+    fileId: "1082435463:4014666382462426883:0:7566a938b4eeaf7b82f0370f118db99fe0b0f8b69740261a5b97e2ccf66b87a7e9c75e586317a614ef"
   },
-
-  // متین نجفی
   {
     lesson: "تاریخ",
     author: "متین نجفی",
-    fileId: "1082435463:8287982780024430337:0:9f7f1411ca4da289b5a90f18f25130fbb814f2c359cb0e6d553bcd644d0503959207a2665475629f"
+    fileId: "1082435463:-7681748467347808509:0:9f7f1411ca4da289266dc76ddde2f9298e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "هوش‌دیجیتال",
+    author: "متین نجفی",
+    fileId: "1082435463:1806834446964104963:0:ad5e88c73fe1d86bcb882c4783545ab3e909f3c0f4c6e883a405ec413241bfe50de2e82b5e9e2d930"
+  },
+  {
+    lesson: "دفاعی",
+    author: "متین نجفی",
+    fileId: "1082435463:-4932899412129210624:0:9749843051de1304ed9ab9dd798d57808e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "زیست",
+    author: "متین نجفی",
+    fileId: "1082435463:-4111974981055668477:0:ecbfeb8f03d3707d589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
   },
   {
     lesson: "شیمی",
     author: "متین نجفی",
-    fileId: "1082435463:-3707765151628779774:0:fcded9183cc2ea807c00fe7ece644a7f698a3984f85a74ffdc80035c96146183c75e586317a614ef"
-  },
-  {
-    lesson: "جبر",
-    author: "متین نجفی",
-    fileId: "1082435463:6133464481847975681:0:86bfb31ccaa1c696a35f5f93c6b233e7e7ad5c137f9cb75d20f4a53e0db6042d1a9ec6f7595b78a8"
-  },
-  {
-    lesson: "هوش‌مصنوعی",
-    author: "متین نجفی",
-    fileId: "1082435463:5193521818646814465:0:ad5e88c73fe1d86bb21986d00a23dea241df4fc1a864b0d3d5ed460d994bd599b6d35658944bb4b648ed0f88580f8994"
-  },
-  {
-    lesson: "معارف",
-    author: "متین نجفی",
-    fileId: "1082435463:1782463092142251777:0:67fe9217776afb6f0e2b73b038f1539ab814f2c359cb0e6d553bcd644d0503959207a2665475629f"
-  },
-  {
-    lesson: "زیست",
-    author: "متین نجفی",
-    fileId: "1082435463:-6109156164062732542:0:ecbfeb8f03d3707c00fe7ece644a7f698a3984f85a74ffdc80035c96146183c75e586317a614ef"
-  },
-  {
-    lesson: "کشکول",
-    author: "متین نجفی",
-    fileId: "1082435463:-5719025980671516927:0:494aeac206198302a4fd627b7aeaab1ed771e937172f0159c8cbca60c04b154a9decd1877e3492c2"
-  },
-  {
-    lesson: "فیزیک",
-    author: "متین نجفی",
-    fileId: "1082435463:7921797386557464320:0:9ce4f9f7c4c2cc5a5579f8cd8472714eb814f2c359cb0e6d553bcd644d0503959207a2665475629f"
+    fileId: "1082435463:-4531237778841002240:0:fcded9183cc2ea80589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
   },
   {
     lesson: "هندسه",
     author: "متین نجفی",
-    fileId: "1082435463:6004245218816237312:0:9e602188365d29cfbf201a3138217ad5b814f2c359cb0e6d553bcd644d0503959207a2665475629f"
-  }
+    fileId: "1082435463:3559164364575219457:0:9e602188365d29cf7db55e9a40a24df78e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "معارف",
+    author: "متین نجفی",
+    fileId: "1082435463:6951420702527397635:0:67fe9217776afb6f6ae364887af858748e2a7020118506f2396c6937047d5dcd1a9ec6f7595b78a8"
+  },
+  {
+    lesson: "جبر",
+    author: "متین نجفی",
+    fileId: "1082435463:-6681925773521969406:0:86bfb31ccaa1c696b9a9feaaa38a55178e91ad7acf039ca39207a2665475629f"
+  },
+  {
+    lesson: "عربی",
+    author: "متین نجفی",
+    fileId: "1082435463:3032558854499933953:0:a3ae9f5fe4d57d26589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
+  },
+  {
+    lesson: "هوش‌مصنوعی",
+    author: "متین نجفی",
+    fileId: "1082435463:5940821600308633346:0:ad5e88c73fe1d86b21986d00a23dea28fc8a110ff1a0ad2d5ed460d994bd599b6d35658944bb4b648ed0f88580f8994"
+  },
+  {
+    lesson: "اجتماعی",
+    author: "متین نجفی",
+    fileId: "1082435463:4891598160430898944:0:99a16bbd348140725eed3b5bd6acb180b9a9feaaa38a55178e91ad7acf039ca39207a2665475629f"
+  },
+  {
+    lesson: "کامپیوتر",
+    author: "متین نجفی",
+    fileId: "1082435463:6581702423721877248:0:849923ebc03cadde25c3a983457e9eb4589ea94e51dace4770df3202bc9ee90098e6e8300af569c3"
+  },
+
 ];
-
-
 
 
 module.exports = async function handler(req, res) {
@@ -183,6 +255,7 @@ module.exports = async function handler(req, res) {
       }
 
       return result;
+
     } catch (error) {
       console.error(
         "BALE_NETWORK_ERROR|" +
@@ -202,6 +275,7 @@ module.exports = async function handler(req, res) {
     }
   };
 
+
   const sendMessage = (chatId, text, keyboard) => {
     const body = {
       chat_id: chatId,
@@ -216,6 +290,7 @@ module.exports = async function handler(req, res) {
 
     return api("sendMessage", body);
   };
+
 
   // ساخت منوی درس‌ها
   const lessonKeyboard = () => {
@@ -242,21 +317,20 @@ module.exports = async function handler(req, res) {
     return keyboard;
   };
 
-  // ساخت منوی نویسندگان هر درس
+
+  // ساخت منوی فایل‌ها و نویسندگان هر درس
   const authorKeyboard = (lesson) => {
     const keyboard = [];
-    const seen = new Set();
 
     for (let i = 0; i < notes.length; i++) {
-      if (
-        notes[i].lesson === lesson &&
-        !seen.has(notes[i].author)
-      ) {
-        seen.add(notes[i].author);
+      if (notes[i].lesson === lesson) {
+        const buttonText = notes[i].part
+          ? notes[i].author + " - " + notes[i].part
+          : notes[i].author;
 
         keyboard.push([
           {
-            text: notes[i].author,
+            text: buttonText,
             callback_data: "note:" + i
           }
         ]);
@@ -273,13 +347,16 @@ module.exports = async function handler(req, res) {
     return keyboard;
   };
 
+
+  // نمایش منوی اصلی
   const showLessons = (chatId) => {
     return sendMessage(
       chatId,
-      `${WEEK_NOTICE}\n\n📚 جزوات دانشکده۴۱\n\nدرس موردنظر را انتخاب کن:`,
+      `${TERM_NOTICE}\n\nدرس موردنظر را انتخاب کنید:`,
       lessonKeyboard()
     );
   };
+
 
   try {
     const update = req.body;
@@ -305,6 +382,7 @@ module.exports = async function handler(req, res) {
         return res.status(200).json({ ok: true });
       }
 
+
       // انتخاب درس
       if (data.startsWith("lesson:")) {
         const lessonIndex = Number(data.split(":")[1]);
@@ -322,10 +400,10 @@ module.exports = async function handler(req, res) {
         if (!hasNotes) {
           await sendMessage(
             chatId,
-            "هنوز جزوه‌ای برای این درس ثبت نشده است.",
+            `${TERM_NOTICE}\n\nبرای این درس هنوز جزوه‌ای ثبت نشده است.`,
             [[
               {
-                text: "⬅️ بازگشت به درس‌ها",
+                text: "⬅️ بازگشت به لیست درس‌ها",
                 callback_data: "back"
               }
             ]]
@@ -336,12 +414,13 @@ module.exports = async function handler(req, res) {
 
         await sendMessage(
           chatId,
-          `${WEEK_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده را انتخاب کن:`,
+          `${TERM_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده یا بخش موردنظر را انتخاب کنید:`,
           authorKeyboard(lesson)
         );
 
         return res.status(200).json({ ok: true });
       }
+
 
       // ارسال جزوه انتخاب‌شده
       if (data.startsWith("note:")) {
@@ -357,15 +436,16 @@ module.exports = async function handler(req, res) {
           chat_id: chatId,
           document: note.fileId,
           caption:
-            "📚 درس " + note.lesson +
-            "\nنویسنده: " + note.author +
-            "\nجزوات هفته یازدهم"
+            TERM_NOTICE +
+            "\n\n📖 درس: " + note.lesson +
+            "\n✍️ نویسنده: " + note.author +
+            (note.part ? "\n📑 " + note.part : "")
         });
 
         if (!result.ok) {
           await sendMessage(
             chatId,
-            "❌ ارسال جزوه ناموفق بود. لطفاً کمی بعد دوباره تلاش کن."
+            "❌ ارسال جزوه ناموفق بود. لطفاً کمی بعد دوباره تلاش کنید."
           );
         }
 
@@ -375,12 +455,14 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true });
     }
 
+
     // دریافت پیام عادی یا پست کانال
     const message = update?.message || update?.channel_post;
 
     if (!message) {
       return res.status(200).json({ ok: true });
     }
+
 
     // ثبت فایل‌های ارسالی به کانال آرشیو
     if (message.document) {
@@ -394,10 +476,12 @@ module.exports = async function handler(req, res) {
       );
     }
 
+
     // پست کانال منوی ربات را فعال نمی‌کند
     if (update?.channel_post) {
       return res.status(200).json({ ok: true });
     }
+
 
     const chatId = message.chat?.id;
     const text = (message.text || "").trim();
@@ -405,6 +489,7 @@ module.exports = async function handler(req, res) {
     if (!chatId) {
       return res.status(200).json({ ok: true });
     }
+
 
     // شروع ربات یا راهنما
     if (text === "/start" || text === "/help") {
