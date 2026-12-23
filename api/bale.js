@@ -414,7 +414,7 @@ module.exports = async function handler(req, res) {
 
         await sendMessage(
           chatId,
-          `${TERM_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده یا بخش موردنظر را انتخاب کنید:`,
+          `${TERM_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده موردنظر را انتخاب کنید:`,
           authorKeyboard(lesson)
         );
 
