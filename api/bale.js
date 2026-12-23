@@ -414,6 +414,22 @@ module.exports = async function handler(req, res) {
         return res.status(200).json({ ok: true });
       }
 
+      // تست موقت ارتباط با API بله
+      if (text === "/testapi") {
+        const test = await api("getMe", {});
+      
+        console.log(
+          "BALE_GETME_TEST|" +
+          JSON.stringify({
+            ok: test.ok,
+            description: test.description,
+            username: test.result?.username
+          })
+        );
+      
+        return res.status(200).json({ ok: true });
+      }
+
       // بازگشت به منوی درس‌ها
       if (data === "back") {
         await showLessons(chatId);
