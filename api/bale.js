@@ -391,7 +391,7 @@ module.exports = async function handler(req, res) {
   const showLessons = (chatId) => {
     return sendMessage(
       chatId,
-      `${TERM_NOTICE}\n\nدرس موردنظر را انتخاب کن:`,
+      `${TERM_NOTICE}\n\nدرس موردنظر را انتخاب کنید:`,
       lessonKeyboard()
     );
   };
@@ -453,7 +453,7 @@ module.exports = async function handler(req, res) {
 
         await sendMessage(
           chatId,
-          `${TERM_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده یا بخش موردنظر را انتخاب کن:`,
+          `${TERM_NOTICE}\n\n📚 درس ${lesson}\n\nنویسنده موردنظر را انتخاب کنید:`,
           authorKeyboard(lesson)
         );
 
@@ -484,7 +484,7 @@ module.exports = async function handler(req, res) {
         if (!result.ok) {
           await sendMessage(
             chatId,
-            "❌ ارسال جزوه ناموفق بود. لطفاً کمی بعد دوباره تلاش کن."
+            "❌ ارسال جزوه ناموفق بود. لطفاً کمی بعد دوباره تلاش کنید."
           );
         }
 
